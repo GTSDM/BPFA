@@ -3,8 +3,8 @@
     "Author": "BP",
     "Name": "BPFA",
     "InternalName": "FAMove",
-    "AssemblyVersion": "0.3.7.1",
-    "Description": "/famove 打开深读商客奇谭或高贝扎歼殛战流程，/famove off 急停。保留鼠标取点、TP、面向与可达鸭接口。",
+    "AssemblyVersion": "0.3.8.1",
+    "Description": "/famove 打开异闻阿罗阿罗岛、深读商客奇谭、高贝扎歼殛战或终极之战流程，/famove off 急停。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -14,9 +14,9 @@
     "Punchline": "本地角色坐标与面向控制，提供可达鸭 IPC。",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/GTSDM/BPFA",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.7.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.7.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.7.1.zip",
-    "LastUpdate": 1797866068
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.8.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.8.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.8.1.zip",
+    "LastUpdate": 1797884136
   }
 ]
