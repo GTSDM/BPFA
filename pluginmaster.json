@@ -1,22 +1,23 @@
 [
   {
     "Author": "BP",
-    "Name": "BPFA",
+    "Name": "Wooper",
     "InternalName": "FAMove",
-    "AssemblyVersion": "0.3.8.1",
-    "Description": "/famove 打开异闻阿罗阿罗岛、深读商客奇谭、高贝扎歼殛战或终极之战流程，/famove off 急停。",
+    "AssemblyVersion": "0.4.0.8",
+    "Description": "输入 /famove 或右键点击悬浮胶囊打开主页。集合后请手动开怪。输入 /famove off 急停。",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "本地角色坐标与面向控制，提供可达鸭 IPC。",
+    "IconUrl": "https://raw.githubusercontent.com/GTSDM/BPFA/main/images/icon.png",
+    "Punchline": "副本流程、移动与面向控制，兼容可达鸭 IPC。",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/GTSDM/BPFA",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.8.1.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.8.1.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/GTSDM/BPFA/main/BPFA-0.3.8.1.zip",
-    "LastUpdate": 1797884136
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/GTSDM/BPFA/main/Wooper-0.4.0.8.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/GTSDM/BPFA/main/Wooper-0.4.0.8.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/GTSDM/BPFA/main/Wooper-0.4.0.8.zip",
+    "LastUpdate": 1797924682
   }
 ]
